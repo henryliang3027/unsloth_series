@@ -1,0 +1,482 @@
+[
+    {
+        "image": "c1.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c2.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c3.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c4.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c5.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c6.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c7.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c8.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c9.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c10.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c11.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c12.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c13.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c14.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c15.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c16.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c17.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c18.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c19.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c20.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c21.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,2"
+    },
+    {
+        "image": "c22.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1"
+    },
+    {
+        "image": "c23.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1"
+    },
+    {
+        "image": "c24.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1"
+    },
+    {
+        "image": "c25.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,1"
+    },
+    {
+        "image": "c26.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,1"
+    },
+    {
+        "image": "c27.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\n麥香綠茶,綠,1"
+    },
+    {
+        "image": "c28.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\nnu sparkling,藍,1\n飲冰室茶集,綠,1"
+    },
+    {
+        "image": "c29.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\nnu sparkling,藍,1\n飲冰室茶集,綠,1"
+    },
+    {
+        "image": "c30.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,2\nnu sparkling,藍,1\n飲冰室茶集,綠,1"
+    },
+    {
+        "image": "c31.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1"
+    },
+    {
+        "image": "c32.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1"
+    },
+    {
+        "image": "c33.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1"
+    },
+    {
+        "image": "c34.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c35.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c36.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c37.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c38.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c39.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c40.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c41.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c42.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c43.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c44.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c45.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c46.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c47.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c48.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c49.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c50.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c51.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c52.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c53.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c54.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c55.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c56.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c57.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c58.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c59.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c60.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c61.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c62.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c63.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c64.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c65.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c66.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c67.jpg",
+        "question": "統計圖中的商品",
+        "answer": "nu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c68.jpg",
+        "question": "統計圖中的商品",
+        "answer": "nu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c69.jpg",
+        "question": "統計圖中的商品",
+        "answer": "nu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c70.jpg",
+        "question": "統計圖中的商品",
+        "answer": "nu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c71.jpg",
+        "question": "統計圖中的商品",
+        "answer": "nu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c72.jpg",
+        "question": "統計圖中的商品",
+        "answer": "nu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c73.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c74.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c75.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c76.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c77.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c78.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c79.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c80.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c81.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,綠,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c82.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c83.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c84.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c85.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c86.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c87.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c88.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c89.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c90.jpg",
+        "question": "統計圖中的商品",
+        "answer": "麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c91.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c92.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c93.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c94.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c95.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    },
+    {
+        "image": "c96.jpg",
+        "question": "統計圖中的商品",
+        "answer": "冷山茶王,藍,1\n麥香綠茶,綠,1\nnu sparkling,藍,1\n飲冰室茶集,紅,1"
+    }
+]
